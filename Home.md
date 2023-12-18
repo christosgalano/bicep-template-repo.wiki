@@ -1,5 +1,3 @@
-# azure-template-repo
-
 ## General
 
 Welcome to the **azure-template-repo**! This repository serves as a foundation for your Azure projects, providing a streamlined setup and management process. With a well-organized structure, comprehensive documentation, and automated workflows, you can focus on building your infrastructure using Bicep with ease.
@@ -39,8 +37,9 @@ The `docs/` folder contains all the necessary documentation to help you effectiv
 
 ## Join the Community and Provide Your Feedback
 
-Information on how to join the community and provide your feedback can be found in [CONTRIBUTING.md](/CONTRIBUTING.md).
+Information on how to join the community and provide your feedback can be found in [CONTRIBUTING.md](https://github.com/christosgalano/azure-template-repo/blob/main/CONTRIBUTING.MD)
 
 ## License
 
-Released under [MIT](/LICENSE) by [@christosgalano](https://github.com/christosgalano).
+Released under [MIT](https://github.com/christosgalano/azure-template-repo/blob/main/LICENSE) by [@christosgalano](https://github.com/christosgalano).
+
