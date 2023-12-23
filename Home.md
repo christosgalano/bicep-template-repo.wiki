@@ -33,8 +33,6 @@ The `.github/workflows/` folder contains a set of automated workflows to streaml
 
 The `docs/` folder contains all the necessary documentation to help you effectively utilize this template repository. It contains information on how to effectively use this repository, how to set up your development environment, and how to use the automated workflows. Specifically, it contains the following files:
 
-- 
-
 ## Join the Community and Provide Your Feedback
 
 Information on how to join the community and provide your feedback can be found in [CONTRIBUTING.md](https://github.com/christosgalano/azure-template-repo/blob/main/CONTRIBUTING.MD)
@@ -42,4 +40,3 @@ Information on how to join the community and provide your feedback can be found 
 ## License
 
 Released under [MIT](https://github.com/christosgalano/azure-template-repo/blob/main/LICENSE) by [@christosgalano](https://github.com/christosgalano).
-
