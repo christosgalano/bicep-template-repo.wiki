@@ -1,6 +1,6 @@
 ## General
 
-Welcome to the wiki for the **azure-template-repo**. The primary purpose of this repository is to offer a standardized and efficient way to streamline your Bicep-related Azure projects. It is designed to be flexible and extensible, allowing you to easily customize it to your needs. It is also intended to be used as a reference for best practices and guidelines for Bicep projects. The repository is designed to be used with GitHub, but it can be adapted to other source control systems.
+Welcome to the wiki for the **azure-template-repo**. The primary purpose of this repository is to offer a standardized and efficient way to streamline your Bicep-related Azure projects. It is designed to be flexible and extensible, allowing you to easily customize it to your needs. It is also intended to be used as a reference for best practices and guidelines for Bicep projects.
 
 ## Layout
 
