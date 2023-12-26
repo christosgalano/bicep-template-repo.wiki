@@ -11,6 +11,11 @@ title: GitFlow
       'git1': '#92d7b5',
       'git2': '#4babb1',
       'git3': '#169086',
+      'gitBranchLabel0': '#000000',
+      'gitBranchLabel1': '#000000',
+      'gitBranchLabel2': '#000000',
+      'gitBranchLabel3': '#000000',
+      'gitBranchLabel4': '#000000',
       'commitLabelBackground': '#ffffff'
     }
   }
