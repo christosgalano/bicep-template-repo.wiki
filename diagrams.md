@@ -1,25 +1,7 @@
 # Diagrams
 
 ```mermaid
----
-title: Proposed Workflow
-config:
-  theme: base
-  themeVariables:
-    git0: '#fff4dd'
-    git1: '#92d7b5'
-    git2: '#4babb1'
-    git3: '#169086'
-    
-    gitBranchLabel0: '#333'
-    gitBranchLabel1: '#333'
-    gitBranchLabel2: '#333'
-    gitBranchLabel3: '#333'
-    
-    commitLabelColor: '#333'
-    commitLabelBackground: '#ffffff'
----
-%%{init: { 'theme': 'base', 'gitGraph': {'commitLabelColor': '#333'}} }%%
+%%{init: { 'title': 'GitFlow', 'theme': 'base', 'gitGraph': {'git0': '#fff4dd', 'git1': '#92d7b5', 'git2': '#4babb1', 'git3': '#169086', 'commitLabelBackground': '#ffffff'}} }%%
 gitGraph
   commit id: "Add parameters"
   commit id: "Create resource group"
