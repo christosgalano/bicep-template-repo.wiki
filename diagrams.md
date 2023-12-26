@@ -2,7 +2,7 @@
 
 ```mermaid
 ---
-title: GitFlow
+title: GitHub Flow
 ---
 gitGraph
   commit id: "Add parameters"
