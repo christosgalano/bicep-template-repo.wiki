@@ -1,7 +1,18 @@
 # Diagrams
 
 ```mermaid
-%%{init: { 'title': 'GitFlow', 'theme': 'base', 'gitGraph': {'git0': '#fff4dd', 'git1': '#92d7b5', 'git2': '#4babb1', 'git3': '#169086', 'commitLabelBackground': '#ffffff'}} }%%
+%%{init: {
+    'title': 'GitFlow',
+    'theme': 'base', 
+    'themeVariables': {
+      'git0': '#fff4dd',
+      'git1': '#92d7b5',
+      'git2': '#4babb1',
+      'git3': '#169086',
+      'commitLabelBackground': '#ffffff'
+    }
+  }
+}%%
 gitGraph
   commit id: "Add parameters"
   commit id: "Create resource group"
