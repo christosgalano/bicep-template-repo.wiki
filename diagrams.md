@@ -5,7 +5,7 @@
 title: GitFlow
 ---
 %%{init: {
-    'theme': 'base', 
+    'theme': 'default', 
     'themeVariables': {
       'git0': '#fff4dd',
       'git1': '#92d7b5',
@@ -45,7 +45,7 @@ gitGraph
 ---
 title: Update Bicep
 ---
-%%{init: {'theme': 'base'}}%%
+%%{init: {'theme': 'default'}}%%
 graph TD
   A[Create new branch] --> B[Make modifications to Bicep]
   B --> C[Validate locally with PSRule and Bicep lint]
@@ -61,7 +61,7 @@ graph TD
 ---
 title: Deploy Bicep
 ---
-%%{init: {'theme': 'base'}}%%
+%%{init: {'theme': 'default'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Deploy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -72,7 +72,7 @@ graph TD
 ---
 title: Environment Destruction
 ---
-%%{init: {'theme': 'base'}}%%
+%%{init: {'theme': 'default'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Destroy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -86,7 +86,7 @@ graph TD
 ---
 title: Update Resource Abbreviations
 ---
-%%{init: {'theme': 'base'}}%%
+%%{init: {'theme': 'default'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Update Resource Abbreviations*]
   B --> C[Run workflow]
