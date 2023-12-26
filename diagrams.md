@@ -5,7 +5,6 @@
 title: GitFlow
 ---
 %%{init: {
-    'title': 'GitFlow',
     'theme': 'default', 
     'themeVariables': {
       'git0': '#fff4dd',
