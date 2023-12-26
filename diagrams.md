@@ -19,6 +19,7 @@ config:
     commitLabelColor: '#333'
     commitLabelBackground: '#ffffff'
 ---
+%%{init: { 'theme': 'base', 'gitGraph': {'commitLabelColor': '#333'}} }%%
 gitGraph
   commit id: "Add parameters"
   commit id: "Create resource group"
