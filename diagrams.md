@@ -5,20 +5,36 @@
 title: GitHub Flow
 ---
 gitGraph
-  commit id: "Add parameters"
-  commit id: "Create resource group"
+  commit id: "Initial commit"
+  branch "add-resource-group-dev"
+  checkout "add-resource-group-dev"
+  commit id: "Update parameters"
+  commit id: "Add resource group"
+  checkout main
+  merge "add-resource-group-dev"
+  
   branch add-network-module
   checkout add-network-module
   commit id: "Add vnet & subnets"
   commit id: "Attach NSGs"
   checkout main
   merge add-network-module
-   
-  branch update-development-env
-  checkout update-development-env
-  commit id: "Reference network module"
+
+  branch add-network-dev
+  checkout add-network-dev
+  commit id: "Reference network module in dev"
+  commit id: "Update PSRule excluded rules"
+  commit id: ".."
   checkout main
-  merge update-development-env
+  merge add-network-dev
+  
+  branch add-network-prod
+  checkout add-network-prod
+  commit id: "Reference network module in prod"
+  commit id: "Update outputs"
+  commit id: "..."
+  checkout main
+  merge add-network-prod
 
   branch "..."
   checkout "..."
