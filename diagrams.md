@@ -5,7 +5,7 @@
 title: GitFlow
 ---
 %%{init: {
-    'theme': 'default', 
+    'theme': 'base', 
     'themeVariables': {
       'git0': '#fff4dd',
       'git1': '#92d7b5',
@@ -16,6 +16,7 @@ title: GitFlow
       'gitBranchLabel2': '#000000',
       'gitBranchLabel3': '#000000',
       'gitBranchLabel4': '#000000',
+      'commitLabel': '#000000',
       'commitLabelBackground': '#ffffff'
     }
   }
@@ -43,9 +44,8 @@ gitGraph
 ```mermaid
 ---
 title: Update Bicep
-config:
-  theme: base
 ---
+%%{init: {'theme': 'base'}}%%
 graph TD
   A[Create new branch] --> B[Make modifications to Bicep]
   B --> C[Validate locally with PSRule and Bicep lint]
@@ -60,9 +60,8 @@ graph TD
 ```mermaid
 ---
 title: Deploy Bicep
-config:
-  theme: default
 ---
+%%{init: {'theme': 'base'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Deploy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -72,9 +71,8 @@ graph TD
 ```mermaid
 ---
 title: Environment Destruction
-config:
-  theme: default
 ---
+%%{init: {'theme': 'base'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Destroy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -87,9 +85,8 @@ graph TD
 ```mermaid
 ---
 title: Update Resource Abbreviations
-config:
-  theme: default
 ---
+%%{init: {'theme': 'base'}}%%
 graph TD
   A[Go to *Actions* tab] --> B[Click *Update Resource Abbreviations*]
   B --> C[Run workflow]
