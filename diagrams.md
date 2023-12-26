@@ -1,9 +1,12 @@
 # Diagrams
 
 ```mermaid
+---
+title: GitFlow
+---
 %%{init: {
     'title': 'GitFlow',
-    'theme': 'base', 
+    'theme': 'default', 
     'themeVariables': {
       'git0': '#fff4dd',
       'git1': '#92d7b5',
