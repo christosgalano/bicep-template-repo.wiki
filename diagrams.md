@@ -12,7 +12,7 @@ gitGraph
   commit id: "Add resource group"
   checkout main
   merge "add-resource-group-dev"
-  
+
   branch add-network-module
   checkout add-network-module
   commit id: "Add vnet & subnets"
@@ -27,7 +27,7 @@ gitGraph
   commit id: ".."
   checkout main
   merge add-network-dev
-  
+
   branch add-network-prod
   checkout add-network-prod
   commit id: "Reference network module in prod"
