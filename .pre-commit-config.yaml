@@ -1,0 +1,16 @@
+repos:
+  - repo: local
+    hooks:
+      - id: check-yaml
+        name: Yaml lint
+        entry: yamllint
+        language: system
+        args:
+          - "--format"
+          - "colored"
+        files: '\.yaml$|\.yml$|\.yamllint$'
+      - id: check-markdown
+        name: Markdown lint
+        entry: markdownlint
+        language: system
+        files: '\.md$'
