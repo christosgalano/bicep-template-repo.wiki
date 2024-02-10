@@ -10,9 +10,6 @@ The development process is managed by the `ci.yaml` GitHub Actions workflow. Thi
 2. Make your changes in this branch and commit them. Each commit should be a small, self-contained change with a descriptive message.
 3. Once you've made all your changes, switch back to the main branch and merge your feature branch into it. This will apply your changes to the main branch.
 
-
-### Example
-
 ![example](assets/images/usage/example.webp)
 
 ## Deploy
@@ -23,8 +20,6 @@ The deployment process is managed by the `deploy.yaml` GitHub Actions workflow. 
 2. Click on the "Deploy Azure Infrastructure" workflow.
 3. Update the parameters as needed for your deployment.
 4. Run the workflow. This will deploy your Bicep files to Azure.
-
-![deploy](assets/images/usage/deploy.webp)
 
 ## Destroy
 
@@ -37,5 +32,3 @@ The destruction process is managed by the `destroy.yaml` GitHub Actions workflow
 5. Go to the Issues tab in GitHub.
 6. Select the latest "Manual approval..." issue. This is a safety measure to ensure that environments aren't destroyed accidentally.
 7. Comment on the desired response to approve or deny the destruction.
-
-![destroy](assets/images/usage/destroy.webp)
