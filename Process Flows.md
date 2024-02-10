@@ -1,7 +1,6 @@
+## GitHub Flow
+
 ```mermaid
----
-title: GitHub Flow
----
 gitGraph
   commit id: "Initial commit"
   branch "add-resource-group-dev"
@@ -40,10 +39,9 @@ gitGraph
 
 ---
 
+## Update Bicep
+
 ```mermaid
----
-title: Update Bicep
----
 graph TD
   A[Create new branch] --> B[Make modifications to Bicep]
   B --> C[Validate locally with PSRule and Bicep lint]
@@ -57,10 +55,9 @@ graph TD
 
 ---
 
+## Deploy Bicep
+
 ```mermaid
----
-title: Deploy Bicep
----
 graph TD
   A[Go to *Actions* tab] --> B[Click *Deploy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -69,10 +66,9 @@ graph TD
 
 ---
 
+## Environment Destruction
+
 ```mermaid
----
-title: Environment Destruction
----
 graph TD
   A[Go to *Actions* tab] --> B[Click *Destroy Azure Infrastructure*]
   B --> C[Update parameters]
@@ -84,10 +80,9 @@ graph TD
 
 ---
 
+## Update Resource Abbreviations
+
 ```mermaid
----
-title: Update Resource Abbreviations
----
 graph TD
   A[Go to *Actions* tab] --> B[Click *Update Resource Abbreviations*]
   B --> C[Run workflow]
