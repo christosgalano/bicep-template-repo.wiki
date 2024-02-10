@@ -1,5 +1,3 @@
-# Process Flows
-
 ```mermaid
 ---
 title: GitHub Flow
