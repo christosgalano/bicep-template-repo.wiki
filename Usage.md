@@ -2,7 +2,7 @@ Below are the main stages of a typical Bicep project and how they correspond to 
 
 ### Develop
 
-The development process is managed by the `ci.yaml` GitHub Actions workflow. This workflow is triggered on pull requests and workflow calls. It performs the following tasks:
+The development process is managed by the `ci.yaml` GitHub Actions workflow. This workflow is triggered on pull requests opened against the main branch. It performs the following tasks:
 
 1. Create a new branch for your changes. The branch name should be descriptive of the changes you're making.
 2. Make your changes in this branch and commit them. Each commit should be a small, self-contained change with a descriptive message.
@@ -12,7 +12,7 @@ The development process is managed by the `ci.yaml` GitHub Actions workflow. Thi
 
 ## Deploy
 
-The deployment process is managed by the `deploy.yaml` GitHub Actions workflow. This workflow is triggered manually (workflow_dispatch). It performs the following tasks:
+The deployment process is managed by the `deploy.yaml` GitHub Actions workflow. This workflow is triggered manually. It performs the following tasks:
 
 1. Go to the Actions tab in GitHub.
 2. Click on the "Deploy Azure Infrastructure" workflow.
@@ -21,7 +21,7 @@ The deployment process is managed by the `deploy.yaml` GitHub Actions workflow. 
 
 ## Destroy
 
-The destruction process is managed by the `destroy.yaml` GitHub Actions workflow. This workflow is also triggered manually (workflow_dispatch). It performs the following tasks:
+The destruction process is managed by the `destroy.yaml` GitHub Actions workflow. This workflow is also triggered manually. It performs the following tasks:
 
 1. Go to the Actions tab in GitHub.
 2. Click on the "Destroy Azure Infrastructure" workflow.
