@@ -1,5 +1,3 @@
-## Usage
-
 Below are the main stages of a typical Bicep project and how they correspond to the repository's structure and workflows.
 
 ### Develop
