@@ -1,4 +1,4 @@
-# Diagrams
+# Process Flows
 
 ```mermaid
 ---
@@ -40,6 +40,8 @@ gitGraph
   checkout "..."
 ```
 
+---
+
 ```mermaid
 ---
 title: Update Bicep
@@ -55,6 +57,8 @@ graph TD
   G --> H[Merge PR to main]
 ```
 
+---
+
 ```mermaid
 ---
 title: Deploy Bicep
@@ -64,6 +68,8 @@ graph TD
   B --> C[Update parameters]
   C --> D[Run workflow]
 ```
+
+---
 
 ```mermaid
 ---
@@ -77,6 +83,8 @@ graph TD
   E --> F[Select the latest *Manual approval...* issue]
   F --> G[Comment the desired response]
 ```
+
+---
 
 ```mermaid
 ---
