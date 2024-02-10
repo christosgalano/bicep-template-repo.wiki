@@ -17,3 +17,9 @@ Specifically, the following secrets should be created:
 ![production-environment](assets/images/github/production-environment.webp)
 
 `AZURE_CLIENT_SECRET` is not needed because this repository uses OIDC authentication (see [Azure](Azure.md) for more information).
+
+## Permissions
+
+For the `update_resource_abbreviations.yaml` workflow to able to create a pull request enable the following:
+
+![allow-pr](assets/images/github/allow-pr.webp)
