@@ -1,6 +1,6 @@
 ## Usage
 
-This repository is designed to streamline your Bicep-related Azure projects. Here's a guide on how to use this template repository:
+Below are the main stages of a typical Bicep project and how they correspond to the repository's structure and workflows.
 
 ### Develop
 
