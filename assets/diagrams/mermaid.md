@@ -1,4 +1,4 @@
-## GitHub Flow
+## Example
 
 ```mermaid
 gitGraph
@@ -39,7 +39,7 @@ gitGraph
 
 ---
 
-## Update Bicep
+## Develop
 
 ```mermaid
 graph TD
@@ -55,7 +55,7 @@ graph TD
 
 ---
 
-## Deploy Bicep
+## Deploy
 
 ```mermaid
 graph TD
@@ -66,7 +66,7 @@ graph TD
 
 ---
 
-## Environment Destruction
+## Destroy
 
 ```mermaid
 graph TD

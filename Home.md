@@ -24,6 +24,7 @@ The documentation is organized into wiki pages to provide detailed information o
 - [**GitHub:**](https://github.com/christosgalano/bicep-template-repo/wiki/GitHub) GitHub-related configurations, workflows, and practices.
 - [**Azure:**](https://github.com/christosgalano/bicep-template-repo/wiki/Azure) Details related to the creation of an Azure Service Principal and assign the required permissions.
 - [**Usage:**](https://github.com/christosgalano/bicep-template-repo/wiki/Usage) Guidelines on how to effectively use this repository.
+- [**Process Flows:**](https://github.com/christosgalano/bicep-template-repo/wiki/Process-Flows) Visual representations of the different stages of development, deployment, and destruction.
 - [**Example:**](https://github.com/christosgalano/bicep-template-repo/wiki/Example) A practical example demonstrating the usage of this repository.
 
 Feel free to explore the respective wiki pages to get detailed insights into each area.
