@@ -1,6 +1,6 @@
 Below are the main stages of a typical Bicep project and how they correspond to the repository's structure and workflows.
 
-### Develop
+## Develop
 
 The development process is managed by the `ci.yaml` GitHub Actions workflow. This workflow is triggered on pull requests opened against the main branch. It performs the following tasks:
 

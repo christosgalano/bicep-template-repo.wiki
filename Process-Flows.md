@@ -2,7 +2,7 @@
 
 ![develop](assets/images/usage/develop.webp)
 
-### Example
+**Example:**
 
 ![example](assets/images/usage/example.webp)
 
