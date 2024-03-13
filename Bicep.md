@@ -52,6 +52,9 @@ environments/
 │  ├─ README.md
 ```
 
+## Stacks
+<!-- TODO: add stacks -->
+
 ## Documentation
 
 All the Bicep files should be well-documented.
