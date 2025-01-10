@@ -1,8 +1,6 @@
 ## Modules
 
-Modules are a way to organize and reuse Bicep files.
-
-The recommended way to organize modules is to create a directory for each module and place the Bicep files in that directory. The directory should also contain a `README.md` file that describes the module and how to use it.
+Modules help organize and reuse Bicep files by encapsulating related Azure resources. A well-structured module improves reusability and maintainability.
 
 A module is not meant to encapsulate every resource in a Bicep file. Instead, a module should encapsulate a set of resources that are related to each other and can be reused across multiple deployments. For example, a module could encapsulate a set of resources that are used to deploy an application, a database, or a network.
 
@@ -24,13 +22,29 @@ modules/
 │  ├─ README.md
 ```
 
+## Stacks
+
+Stacks are reusable infrastructure templates designed for deployment across multiple environments (dev, staging, prod). They consolidate common resources, allowing for centralized management and consistency.
+
+The recommended way to organize stacks is to create a directory for each stack and place the Bicep files in that directory. The directory should also contain a `README.md` file that describes the stack and how to use it, as well as a parameters file that contains the parameters for the stack.
+
+The following is an example of how to organize stacks:
+
+```text
+stacks/
+├─ etl/
+│  ├─ main.bicep
+│  ├─ main.bicepparam
+│  ├─ README.md
+├─ openai-bot/
+│  ├─ main.bicep
+│  ├─ main.bicepparam
+│  ├─ README.md
+```
+
 ## Environments
 
-Environments are a way to organize Bicep root modules.
-
-A root module is a Bicep file that is meant to be deployed.
-
-An environment is a set of Bicep files that are used to deploy a set of resources to a specific environment, such as development, staging, or production.
+Environments represent the context in which resources are deployed (development, staging, production). Each environment has its own configuration and parameterization.
 
 The recommended way to organize environments is to create a directory for each environment and place the Bicep files in that directory. The directory should also contain a `README.md` file that describes the environment and how to use it, as well as a parameters file that contains the parameters for the environment.
 
@@ -51,9 +65,6 @@ environments/
 │  ├─ main.bicepparam
 │  ├─ README.md
 ```
-
-## Stacks
-<!-- TODO: add stacks -->
 
 ## Documentation
 
