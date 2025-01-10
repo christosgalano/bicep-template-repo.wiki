@@ -10,11 +10,10 @@ The repository is organized into the following key sections:
 
 - `.psrule`: This directory is intended to house custom PSRule rules and baselines.
 
-- `bicep`: Main directory for Bicep code.
-  - `environments`: Contains subdirectories for different Azure environments (e.g., development, production), each with Bicep code, parameters, and metadata. These are the "root" modules that get deployed.
-  - `modules`: Houses reusable Bicep modules, that are referenced in the root modules.
-
-<!-- TODO: add stacks -->
+- `bicep`: Core infrastructure code
+  - `environments`: Root modules for environment-specific deployments (e.g., development, staging, production)
+  - `modules`: Reusable Bicep modules (e.g., networking, databases)
+  - `stacks`: Aggregated infrastructure stacks composed of multiple modules and resources
 
 Additionally, the repository includes various configuration files, contributing guidelines, a license, and a .gitignore file.
 
