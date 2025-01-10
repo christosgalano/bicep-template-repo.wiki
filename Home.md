@@ -6,10 +6,8 @@ Welcome to the wiki for the **bicep-template-repo**. The primary purpose of this
 
 The repository is organized into the following key sections:
 
-- `.github`: Contains GitHub-related files, including issue templates, scripts, workflows, and configuration files.
-
-- `.psrule`: This directory is intended to house custom PSRule rules and baselines.
-
+- `.github`: Contains GitHub-related files, including issue templates, scripts, workflows, and configuration files
+- `.psrule`: This directory is intended to house custom PSRule rules and baselines
 - `bicep`: Core infrastructure code
   - `environments`: Root modules for environment-specific deployments (e.g., development, staging, production)
   - `modules`: Reusable Bicep modules (e.g., networking, databases)
