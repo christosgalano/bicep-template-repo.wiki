@@ -20,6 +20,6 @@ Specifically, the following secrets should be created:
 
 ## Permissions
 
-For the `update_resource_abbreviations.yaml` workflow to able to create a pull request enable the following:
+For the `update-resource-abbreviations.yaml` workflow to able to create a pull request enable the following:
 
 ![allow-pr](assets/images/github/allow-pr.webp)
